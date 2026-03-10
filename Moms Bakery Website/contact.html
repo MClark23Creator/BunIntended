@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Bun Intended</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="navbar">
+      <a class="brand" href="index.html">Bun Intended</a>
+      <nav class="navlinks">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a class="active" href="contact.html">Contact</a>
+        <a href="about.html">About The Baker</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Contact / Orders</h1>
+    <p class="small">
+      Fill out the form below to place an order request. We will review your request
+      and contact you to confirm details and availability.
+    </p>
+
+    <div class="form">
+      <form action="https://formsubmit.co/merik.clark@yahoo.com" method="POST">
+        <input type="hidden" name="_subject" value="New Bakery Order Request">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="https://yourusername.github.io/your-repo-name/contact.html">
+
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" placeholder="Your name" required />
+
+        <label for="phone">Phone</label>
+        <input id="phone" name="phone" type="tel" placeholder="(555) 555-5555" required />
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required />
+
+        <label for="date">Pickup / Event Date</label>
+        <input id="date" name="pickup_date" type="date" required />
+
+        <label for="orderType">Order Type</label>
+        <input id="orderType" name="order_type" type="text" placeholder="Sourdough loaf, cinnamon rolls, cookies, etc." required />
+
+        <label for="details">Order Details</label>
+        <textarea id="details" name="details" placeholder="Please include quantity, flavors, special requests, and any other details." required></textarea>
+
+        <div class="button-row">
+          <button class="btn primary" type="submit">Submit Order</button>
+          <button class="btn" type="reset">Reset</button>
+        </div>
+      </form>
+    </div>
+
+    <h2 class="section-title">Other ways to reach us</h2>
+    <p class="small">
+      <a href="mailto:jamieed78@yahoo.com">📧 Email Us</a><br />
+      <a href="tel:+19182321432">📞 Call Us</a><br />
+      📱 Instagram: @blahblahblah<br />
+      📍 Tulsa, OK
+    </p>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>© <span id="year"></span> Bun Intended</div>
+      <div class="small">Thank you for supporting local!</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bun Intended</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="navbar">
+      <a class="brand" href="index.html">Bun Intended</a>
+      <nav class="navlinks">
+        <a class="active" href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About The Baker</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img src="images/3Bread.jpg" alt="Fresh baked goods from Mom’s Bakery" />
+      <div class="hero-card">
+        <h1>Fresh baked, made with love.</h1>
+        <p class="small">
+          Sourdough products and custom orders for birthdays, holidays, and events.
+          Local pickup available.
+        </p>
+        <div class="button-row">
+          <a class="btn primary" href="menu.html">See Menu</a>
+          <a class="btn" href="contact.html">Place an Order</a>
+        </div>
+        <p class="small" style="margin-top:12px;">
+          📍 Tulsa, OK &nbsp; • &nbsp; ⏰ Changes with orders
+        </p>
+      </div>
+    </section>
+
+    <h2 class="section-title">Featured Favorites</h2>
+    <section class="grid">
+      <article class="card">
+        <img src="images/6Bread.jpg" alt="Signature cake" />
+        <div class="pad">
+          <h3>Variety of Sourdough</h3>
+          <p class="small">Custum made to order</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="images/2CinnRolls.jpg" alt="Fresh cookies" />
+        <div class="pad">
+          <h3>Sourdough Cinnamon Rolls</h3>
+          <p class="small">Classic favorites!</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="images/2Bread.jpg" alt="Cupcakes" />
+        <div class="pad">
+          <h3>Space Filler</h3>
+          <p class="small">Great for parties!</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>© <span id="year"></span> Bun Intended</div>
+      <div class="small">Follow us on Instagram • Facebook</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About the Baker | Bun Intended</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="navbar">
+      <a class="brand" href="index.html">Bun Intended</a>
+      <nav class="navlinks">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="contact.html">Contact</a>
+        <a class="active" href="about.html">About The Baker</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img src="images/3Bread.jpg" alt="Fresh sourdough bread from Mom’s Bakery" />
+      <div class="hero-card">
+        <h1>About The Baker</h1>
+        <p class="small">
+          Handcrafted sourdough breads, cinnamon rolls, and homemade baked goods
+          made with care, patience, and love.
+        </p>
+      </div>
+    </section>
+
+    <h2 class="section-title">Our Story</h2>
+    <section class="grid">
+      <article class="card">
+        <div class="pad">
+          <h3>How It Started</h3>
+          <p class="small">
+            Bun Intended began with a love for homemade bread and a hobby. What started as a small kitchen hobby grew
+            into a passion for creating fresh, handcrafted baked goods for family,
+            friends, and the local community.
+          </p>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="pad">
+          <h3>The Baking Process</h3>
+          <p class="small">
+            Each loaf is made using a naturally fermented sourdough starter and
+            simple ingredients. The slow fermentation process helps create the
+            rich flavor, texture, and freshness that make sourdough so special.
+          </p>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="pad">
+          <h3>What We Offer</h3>
+          <p class="small">
+            Along with classic sourdough loaves, the bakery also offers sourdough
+            cinnamon rolls and other homemade treats. Every order is baked fresh
+            and prepared with the same care that goes into baking for our own family.
+          </p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>© <span id="year"></span> Bun Intended</div>
+      <div class="small">Follow us on Instagram • Facebook</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

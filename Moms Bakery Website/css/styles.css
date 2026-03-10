@@ -1,0 +1,250 @@
+/* =========================
+   Mom's Bakery Theme
+   Warm fall bakery colors
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Pacifico&display=swap');
+
+/* Color palette */
+:root{
+  --bakery-cream: #fff7ec;
+  --bakery-brown: #5c3a21;
+  --bakery-caramel: #c47a2c;
+  --bakery-light: #f4e3d2;
+  --bakery-shadow: rgba(0,0,0,0.10);
+}
+
+/* Reset */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+/* Page */
+body{
+  font-family: 'Playfair Display', serif;
+  background-color: var(--bakery-cream);
+  color: var(--bakery-brown);
+  line-height: 1.6;
+}
+
+/* Header */
+header{
+  background-color: var(--bakery-light);
+  border-bottom: 3px solid var(--bakery-caramel);
+}
+
+/* Navigation bar */
+.navbar{
+  max-width:1100px;
+  margin:auto;
+  padding:20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap: 16px;
+}
+
+/* Bakery name */
+.brand{
+  font-family: 'Pacifico', cursive;
+  font-size:32px;
+  color: var(--bakery-brown);
+  text-decoration:none;
+  line-height: 1;
+}
+
+/* Nav links */
+.navlinks{
+  display:flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.navlinks a{
+  text-decoration:none;
+  font-weight:bold;
+  color: var(--bakery-brown);
+  padding: 8px 10px;
+  border-radius: 10px;
+}
+
+.navlinks a:hover,
+.navlinks a.active{
+  color: var(--bakery-caramel);
+  background: rgba(196,122,44,0.10);
+}
+
+/* Main content */
+main{
+  max-width:1100px;
+  margin:auto;
+  padding:30px 20px;
+}
+
+/* Headings / text spacing */
+h1, h2, h3{
+  line-height: 1.2;
+}
+
+.section-title{
+  margin: 26px 0 12px;
+}
+
+/* Small text helper */
+.small{
+  font-size: 0.98rem;
+  opacity: 0.92;
+}
+
+/* Hero section */
+.hero{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:20px;
+  align-items: start; /* keeps text aligned nicely and prevents weird overlap */
+}
+
+.hero img{
+  width:100%;
+  height: 360px;
+  object-fit: cover;
+  border-radius:15px;
+  box-shadow: 0 6px 18px var(--bakery-shadow);
+}
+
+/* Hero card */
+.hero-card{
+  background: white;
+  border-radius: 15px;
+  padding: 18px;
+  box-shadow: 0 6px 18px var(--bakery-shadow);
+}
+
+.hero-card h1{
+  margin-bottom: 10px;
+}
+
+/* This is what fixes the "overlap" look */
+.hero-card p{
+  margin: 10px 0;
+}
+
+/* Button row (prevents buttons colliding with text) */
+.button-row{
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+  margin: 12px 0 10px;
+}
+
+/* Buttons */
+.btn{
+  display:inline-block;
+  padding:10px 16px;
+  border:none;
+  border-radius:10px;
+  background-color: var(--bakery-caramel);
+  color:white;
+  font-weight:bold;
+  text-decoration:none;
+  white-space: nowrap; /* prevents squished button text */
+  cursor: pointer;
+}
+
+.btn:hover{
+  background-color: var(--bakery-brown);
+}
+
+/* Product grid */
+.grid{
+  margin-top:18px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+  gap:20px;
+}
+
+/* Cards */
+.card{
+  background:white;
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:0 6px 18px var(--bakery-shadow);
+}
+
+.card img{
+  width:100%;
+  height: 210px;
+  object-fit: cover;
+  display:block;
+}
+
+.pad{
+  padding:15px;
+}
+
+.pad h3{
+  margin-bottom: 6px;
+}
+
+/* Forms (contact page) */
+.form{
+  max-width: 700px;
+  background: white;
+  padding: 16px;
+  border-radius: 15px;
+  box-shadow:0 6px 18px var(--bakery-shadow);
+}
+
+label{
+  font-weight: 700;
+  display:block;
+  margin-top: 12px;
+}
+
+input, textarea{
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font: inherit;
+}
+
+textarea{
+  min-height: 120px;
+}
+
+/* Responsive map/iframe safety */
+iframe{
+  width: 100%;
+  max-width: 100%;
+  border: 0;
+  display: block;
+  border-radius: 12px;
+}
+
+/* Footer */
+footer{
+  background-color: var(--bakery-light);
+  text-align:center;
+  padding:20px;
+  margin-top:40px;
+  border-top:3px solid var(--bakery-caramel);
+}
+
+/* Mobile fixes */
+@media (max-width: 900px){
+  .hero{
+    grid-template-columns: 1fr;
+  }
+
+  .hero img{
+    height: 280px;
+  }
+
+  .brand{
+    font-size: 28px;
+  }
+}

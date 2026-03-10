@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu | Bun Intended</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="navbar">
+      <a class="brand" href="index.html">Bun Intended</a>
+      <nav class="navlinks">
+        <a href="index.html">Home</a>
+        <a class="active" href="menu.html">Menu</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About The Baker</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+  <h1>Bakery Menu</h1>
+  <p class="menu-intro">
+    Fresh sourdough breads and baked treats made with care. 
+    All items are baked fresh in small batches.
+  </p>
+
+  <section class="menu-section">
+    <h2>Sourdough Loaves</h2>
+    <ul class="menu-list">
+      <li><span>Original Sourdough Loaf</span><span>$10</span></li>
+      <li><span>Original Sourdough Sandwich Loaf</span><span>$10</span></li>
+      <li><span>Sourdough Everything Loaf</span><span>$12</span></li>
+      <li><span>Sourdough Cinnamon Raisin Loaf</span><span>$12</span></li>
+      <li><span>Iced Lemon Sourdough Loaf</span><span>$12</span></li>
+      <li><span>Double Chocolate Sourdough Loaf</span><span>$14</span></li>
+      <li><span>Sourdough S’mores Loaf</span><span>$14</span></li>
+      <li><span>Sourdough Jalapeño Cheddar Loaf</span><span>$14</span></li>
+      <li><span>Sourdough Lemon Blueberry Loaf</span><span>$14</span></li>
+    </ul>
+  </section>
+
+  <section class="menu-section">
+    <h2>Sourdough Treats</h2>
+    <ul class="menu-list">
+      <li><span>Sourdough Cinnamon Roll</span><span>$5</span></li>
+      <li><span>Sourdough Cinnamon Rolls (4 Pack)</span><span>$20</span></li>
+      <li><span>Iced Strawberry Sourdough Cake</span><span>$12</span></li>
+    </ul>
+  </section>
+
+  <p class="menu-note">
+    *Menu items may vary depending on ingredient availability and seasonal flavors.
+  </p>
+</main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>© <span id="year"></span> Bun Intended</div>
+      <div class="small">Local pickup • Custom orders</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
